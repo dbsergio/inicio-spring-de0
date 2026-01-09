@@ -1,0 +1,3 @@
+api:
+  url: "https://example.com"
+  timeout-ms: 50
